@@ -1,0 +1,27 @@
+# Sony BRAVIA: vorsichtige, herstellerspezifische Pi-hole-Liste
+# Zusammengestellt aus den Sony-Abschnitten dieser Quellen:
+# https://github.com/Okazakee/tv-dns-blocklist
+# https://github.com/hkamran80/blocklists/blob/main/smart-tv.txt
+#
+# Absichtlich nur einzelne Sony-/Samba-TV-Hosts, keine pauschalen Zonen wie
+# sony.tv, ndmdhs.com, biv.sony.tv oder akamaihd.net.
+# Nicht enthalten: bravia.dl.playstation.net, sonybivstatic-a.akamaihd.net
+# und TV-SideView-Konfigurationshosts, um Updates, Inhalte und Zweitbildschirm
+# möglichst wenig zu beeinträchtigen.
+
+# Sony-Messung / Telemetrie
+api-mf1.meta.ndmdhs.com
+b02.black.ndmdhs.com
+bdcore-apr-lb.bda.ndmdhs.com
+call.me.sel.sony.com
+bravia-cfgdst-ore-pro.bda.ndmdhs.com
+
+# Samba TV ACR / Zuschauererkennung auf BRAVIA
+api.cid.samba.tv
+events.cid.samba.tv
+platform.cid.samba.tv
+preferences.cid.samba.tv
+
+# Gerätebezogene Sony-Werbe-/Tracking-Hosts
+ad8641f3cff742de893d919add74c2bb.ssm1.internet.sony.tv
+ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv
